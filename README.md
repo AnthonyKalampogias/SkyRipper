@@ -4,7 +4,6 @@
 
 No scraping required. No API keys. Just grab the data and build something cool.
 
-> Made with love by a solo dev and Skylanders fan. If this saved you time, you're welcome to [buy me a coffee ☕](https://buymeacoffee.com/kalampogias) — but absolutely no pressure.
 
 ---
 
@@ -225,11 +224,13 @@ The dataset currently covers **playable Skylander characters**. Planned future a
 
 ---
 
-## Disclaimer
+## ⚠️ Disclaimer
 
-This project is **unofficial and not affiliated with Activision or Toys for Bob** in any way.
+This project is a **fan-made, unofficial resource and is not affiliated with, endorsed by, or sponsored by Activision or Toys for Bob** in any way.
 
 All Skylanders characters, names, and imagery are property of Activision Publishing, Inc. This dataset is intended for fan and educational use only. Data is sourced from the community-maintained [Skylanders Wiki](https://skylanders.fandom.com).
+
+I do not own nor claim any of the presented data on this repository! The intent to creating the data set is to archive in a json format the data and boost learning capabilites of developers with the skylanders franchise and never monetize the provided content.
 
 The scraping script used to generate this dataset is not included in this repository to protect the Fandom API from excessive requests.
 
